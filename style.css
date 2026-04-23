@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.scoreboard {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 360px;
+  text-align: center;
+}
+
+.score {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.buttons button {
+  margin: 4px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#matchInfo, #summary, #commentary {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#commentary {
+  max-height: 120px;
+  overflow-y: auto;
+  border-top: 1px solid #475569;
+  padding-top: 5px;
+}

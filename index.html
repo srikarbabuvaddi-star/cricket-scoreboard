@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Match Scoreboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scoreboard">
+  <h1>Test Match Scoreboard</h1>
+
+  <h2 id="teamName">India - 1st Innings</h2>
+
+  <div class="score">
+    <span id="runs">0</span> /
+    <span id="wickets">0</span>
+  </div>
+
+  <div class="overs">
+    Overs: <span id="overs">0.0</span>
+  </div>
+
+  <div class="buttons">
+    <button onclick="addRun(0)">0</button>
+    <button onclick="addRun(1)">1</button>
+    <button onclick="addRun(2)">2</button>
+    <button onclick="addRun(4)">4</button>
+    <button onclick="addRun(6)">6</button>
+    <button onclick="addBall()">Ball</button>
+    <button onclick="addWicket()">Wicket</button>
+    <button onclick="declare()">Declare</button>
+    <button onclick="nextDay()">Next Day</button>
+    <button onclick="resetMatch()">Reset Match</button>
+  </div>
+
+  <div id="matchInfo"></div>
+  <div id="summary"></div>
+  <div id="commentary"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
